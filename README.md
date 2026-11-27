@@ -1,3 +1,5 @@
+![ultra-bootscreen-manager — обложка проекта](docs/banner.svg)
+
 # Ultra Bootscreen Manager
 
 Меняй заставку UltraNX прямо на Nintendo Switch: выбирай готовый BMP, смотри предпросмотр и возвращай предыдущую заставку из бэкапа.
